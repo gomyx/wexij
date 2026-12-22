@@ -1,6 +1,6 @@
 # wexij
 
-wexij: point it at your measured quantities, get a list of byte prefix findings, nothing more.
+With a default limit of 1349 findings, wexij is a command-line program that checks its input and prints one line per problem.
 
 wexij - byte prefix for measured quantities, in TypeScript
 
